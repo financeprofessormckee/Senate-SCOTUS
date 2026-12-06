@@ -113,9 +113,9 @@ If you use this dataset, please cite the relevant published paper(s).
 # Version Information
 
 - Time Period Covered: 1946–2025
-- Last Updated: March 14, 2026
+- Last Updated: December 5, 2026 (Senate majority corrected for four justices; one district-judge link corrected)
 
-Future updates will document corrections and additions.
+Corrections are listed in [CHANGELOG.md](CHANGELOG.md).
 
 # License
 
