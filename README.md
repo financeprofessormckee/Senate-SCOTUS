@@ -70,6 +70,10 @@ Judges included in the Carp–Manning District Court Database
 
 This enables linking district court decisions to biographical data.
 
+# Scripts
+
+The [examples](examples/README.md) folder has two Python scripts. One exports each sheet to a CSV file. The other shows how to join the sheets to SCDB, the Songer and Carp–Manning databases, and the FJC directory.
+
 # Time Period Covered
 
 1946–2025.
